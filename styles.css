@@ -1,0 +1,35 @@
+*{
+    font-family: Arial, Helvetica, sans-serif;
+    color: blue;
+}
+body {
+    margin: 20px;
+}
+
+form div {
+    margin-bottom: 10px;
+}
+
+label {
+    display: block;
+    margin-bottom: 5px;
+}
+
+input {
+    width: 200px;
+    margin-bottom: 10px;
+    border-radius: 3px;
+}
+
+button {
+    margin-right: 10px;
+    border-radius: 3px;
+}
+
+main {
+    margin-top: 20px;
+}
+
+#totalPrecios {
+    margin-top: 20px;
+}
